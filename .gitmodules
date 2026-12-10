@@ -1,0 +1,3 @@
+[submodule "upstream/shrincs-golf"]
+	path = upstream/shrincs-golf
+	url = https://github.com/Layr-Labs/shrincs.golf.git
